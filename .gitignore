@@ -1,0 +1,23 @@
+# Virtual environments (DON'T UPLOAD THESE!)
+venv310/
+venv311/
+env/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter notebooks (optional - keep if you want them)
+*.ipynb
+.ipynb_checkpoints/
+
+# Data files (keep only if needed)
+*.csv
+*.npy
+*.png
+
+# Large model files (upload to Hugging Face instead)
+fake_news_model/*.bin
